@@ -1,0 +1,49 @@
+{
+    "name": "nasrinrezaei-dev/laravel-payment-gateway",
+    "description": "Unified payment gateway package for Laravel supporting Stripe, PayPal and Razorpay",
+    "keywords": ["laravel", "payment", "gateway", "stripe", "paypal", "razorpay"],
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "nasrinrezaei45",
+            "email": "nasrinrezaei45@gmail.com"
+        }
+    ],
+    "require": {
+        "php": "^8.2",
+        "illuminate/support": "^10.0|^11.0",
+        "illuminate/http": "^10.0|^11.0",
+        "guzzlehttp/guzzle": "^7.8"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^9.0",
+        "phpunit/phpunit": "^11.0",
+        "mockery/mockery": "^1.6"
+    },
+    "autoload": {
+        "psr-4": {
+            "NasrinrezaeiDev\\LaravelPaymentGateway\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "NasrinrezaeiDev\\LaravelPaymentGateway\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "NasrinrezaeiDev\\LaravelPaymentGateway\\PaymentGatewayServiceProvider"
+            ],
+            "aliases": {
+                "PaymentGateway": "NasrinrezaeiDev\\LaravelPaymentGateway\\Facades\\PaymentGateway"
+            }
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true,
+    "scripts": {
+        "test": "phpunit"
+    }
+}
